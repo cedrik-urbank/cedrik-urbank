@@ -1,6 +1,6 @@
 # Cedrik
 
-Computer Science student at TU Berlin, interested in integrations, automation, and real-time systems.
+Computer Science student at TU Berlin, currently interested in integrations and automation.
 
 ## Projects
 
